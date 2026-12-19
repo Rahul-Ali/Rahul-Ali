@@ -1,15 +1,123 @@
-# 💫 About Me:
-I’m an AI Platform Engineer (SDE II) at Verizon, working at the intersection of multi-agent systems, distributed infrastructure, and production-scale AI. Over the past 4 years, I’ve focused on designing and shipping platforms that move beyond prototypes into real, measurable impact 🚀<br><br>🔥 Executive Summary<br><br>🤖 Agentic AI Pioneer: Architecting multi-agent systems using LangGraph and Gemini, leveraging fine-tuned SLMs to automate enterprise-grade reasoning.<br><br>⚡ High-Scale Engineering: Designing robust microservices and caching layers (Redis) capable of sustaining 1 Million+ concurrent user load tests.<br><br>🏗️ End-to-End Ownership: Driving the full lifecycle from system design and backend development to CI/CD and deployment (Ansible, Jenkins, Nginx).<br><br>🛡️ "Engineering First" Mindset: Grounding AI in rock-solid principles—sub-second latencies, horizontal scaling, and hardened security (OAuth2, JWT).<br><br>🚀 Current Focus: Agentic AI & Extreme Scale @ Verizon I architected and shipped an enterprise-grade Agentic AI-Powered Load Testing Platform from the ground up. This was a complex orchestration of intelligence and heavy-duty infrastructure:<br>Multi-Agent Orchestration: Deployed LangGraph and Gemini to build autonomous agents for dynamic test scenario generation and real-time bottleneck analysis.<br>Architecting for 1M+ Users: Redesigned application and DB architecture for massive scale. Implemented aggressive Redis caching, rate limiting, and horizontal scaling of InfluxDB to eliminate performance bottlenecks.<br>The Result: Delivered an 80% reduction in manual testing effort while dramatically hardening enterprise system reliability.<br><br>🛠️ Technical Arsenal:<br>AI & ML:   Agentic AI, Multi-Agent Orchestration (LangGraph), Agentic RAG, Gemini/GPT-4, SLM Fine-Tuning, Vector Databases.<br><br>Backend & Architecture:   High-Performance Microservices, Python (FastAPI), Node.js, Distributed Systems, Redis Caching, Rate Limiting, Auth Security.<br><br>Infrastructure & DevOps:   AWS (EC2, S3, Lambda), Docker, Ansible, Jenkins, Nginx, Linux, CI/CD Pipelines.<br>Data & Observability: PostgreSQL, MongoDB, InfluxDB (Horizontal Scaling), Grafana, Kibana, Distributed Tracing.<br><br>Frontend:   React.js, Redux, Performance Optimization.<br><br>⚡ The AI-Powered Engineer As a "Power User" of AI-assisted development (Cursor, GitHub Copilot), I accelerate delivery cycles while maintaining architectural integrity. I pride myself on being an end-to-end owner—taking complete responsibility for a project from the first line of code to production deployment.<br><br>
+<div align="center">
 
+# Rahul Ali
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rahul-ali-8504bb224) 
+### AI Platform Engineer &nbsp;|&nbsp; Agentic AI & RAG Platforms &nbsp;|&nbsp; AWS Bedrock, ECS & Azure &nbsp;|&nbsp; SRE @ 300K+ Scale
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=InfluxDB&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username= Rahul-Ali&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user= Rahul-Ali&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username= Rahul-Ali&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+*"I build AI platforms that don't just assist — they power 300,000+ users to build and execute autonomous agents at enterprise scale."*
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+  <a href="https://www.linkedin.com/in/rahulalisde/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rahulali434@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Rahul-Ali">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## Executive Overview
+
+I am a **Senior AI/ML Platform Engineer** with **4+ years** of experience operating at the intersection of **AI Architecture, AWS Solutions Architecture, and Site Reliability Engineering (SRE)**.
+
+- **Current — JPMorganChase (JPMC):** Building, managing, and ensuring SRE reliability for a **large-scale enterprise AI platform serving 300,000+ users**—a self-service GenAI & Agentic platform (comparable to **Claude / Gemini** workspaces) where teams build custom **AI agents** and high-precision **RAG** workflows, deployed across **AWS Bedrock, AWS ECS, and Azure**.
+- **Previous — Verizon:** Sole architect (`0 → 1`) of an Enterprise Agentic AI Load Testing Platform that scaled to **1M+ concurrent simulated users** at **sub-500ms P99 latency**, cut manual QA effort by **80%**, and delivered **$1.5M+ in annual cost savings**.
+
+> **Engineering Philosophy:** Building an AI agent is one thing; building the **platform** that lets 300,000+ users reliably create, ground, govern, and run agents in production is a distributed systems and SRE problem first.
+
+---
+
+## Core Architecture & Engineering Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Platform, Agent Builder & Enterprise RAG</h3>
+      <ul>
+        <li><strong>Self-Service Agent Platforms:</strong> Designing Claude/Gemini-style enterprise platforms that empower users to create, configure, and run custom AI agents safely.</li>
+        <li><strong>RAG-as-a-Platform:</strong> High-precision ingestion, hybrid retrieval, vector search, reranking, grounding, and citation pipelines built as reusable platform primitives.</li>
+        <li><strong>Multi-Agent Orchestration:</strong> Stateful agent workflows, tool-use, memory, and observability using <strong>LangGraph, Google ADK, MCP, and LangSmith</strong>.</li>
+        <li><strong>Governance & Evals:</strong> Guardrails, prompt management, token/cost controls, and automated evaluation harnesses for production reliability.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ AWS Solutions Architecture, Multi-Cloud & SRE</h3>
+      <ul>
+        <li><strong>AWS Bedrock & Cloud Architecture:</strong> Bedrock Runtime, Agents, Knowledge Bases, Guardrails, Provisioned/Cross-Region Throughput, <strong>AWS ECS</strong>, Lambda, EC2, S3, FSx, IAM, and API Gateway/ALB.</li>
+        <li><strong>Multi-Cloud AI Deployment:</strong> Production AI platform deployment and model routing across <strong>AWS Bedrock</strong>, <strong>Azure</strong>, and <strong>GCP</strong>.</li>
+        <li><strong>SRE @ 300K+ User Scale:</strong> High availability, SLO/SLI management, LLM fallback & circuit-breaking, rate limiting, and <strong>Redis</strong> caching for sub-second latencies.</li>
+        <li><strong>Distributed Backends & Telemetry:</strong> Python (FastAPI), Node.js, GraphQL, gRPC, Docker, Ansible, Jenkins, Nginx, Grafana, Kibana, and distributed tracing.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Experience & Impact Highlights
+
+### 🏦 JPMorganChase (JPMC) — *Software Engineer II, AI/ML Platform Reliability*
+`Jun 2026 – Present · Bengaluru, India`
+- **300K+ User Enterprise AI Platform:** Managing, building, and maintaining core platform infrastructure and SRE reliability for an enterprise-wide AI platform serving **300,000+ users**.
+- **Agent Builder & RAG-as-a-Platform:** Architecting high-level **RAG** and **self-service AI agent creation** capabilities—enabling teams across the organization to build and run custom agents with enterprise guardrails.
+- **Multi-Cloud & AWS Solutions Architecture:** Deploying and scaling production AI workloads using **AWS Bedrock**, **AWS ECS**, and **Azure**, with automated failover, rate limiting, observability, and cost/latency optimization.
+
+### 🚀 Verizon — *Software Development Engineer II → SDE-I*
+`Apr 2022 – May 2026 · Hyderabad, India`
+- **0 → 1 Enterprise Agentic AI Platform:** Sole architect & lead engineer for an autonomous multi-agent load testing platform (**LangGraph, Gemini, MCP**) automating test scenario generation, distributed execution, and real-time bottleneck analysis.
+- **Extreme Scale & Latency:** Re-engineered core services and databases (**Redis** caching, rate limiting, horizontal **InfluxDB** scaling) to sustain **1M+ concurrent simulated users** at **sub-500ms P99 latency**.
+- **Measurable Business Impact:** Delivered an **80% reduction in manual QA effort**, **70% reduction in team dependency**, and **$1.5M+ in annual cost savings**.
+- **Microservices & APIs:** Engineered **GraphQL** (cutting payload sizes by **30%**), **gRPC** inter-service meshes, **50+ production REST APIs** (FastAPI & Node.js), live React.js KPI dashboards, and automated AWS/Ansible/Jenkins CI/CD pipelines.
+
+---
+
+## Technical Stack
+
+<div align="center">
+
+**AI, Agents & Cloud Platforms**
+
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&labelColor=FF9900)
+![AWS ECS](https://img.shields.io/badge/AWS_ECS_%26_Cloud-232F3E?style=for-the-badge&labelColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Backend, APIs & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**SRE, DevOps & Observability**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+</div>
+
+---
+
+## Certifications & Recognition
+
+- **[Google AI Professional Certificate](https://coursera.org/share/7d0fc893fbece9930c008978dfca9d12)** — *Google (Issued Apr 2026)*
+- **[Oracle Cloud Infrastructure 2025 Certified Generative AI Professional](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F39A28D44574E6D38B9046220818C2FFE59B668DAE7CBDDACDD4B3F9B04F27FB)** — *Oracle (Oct 2025 – Oct 2027)*
+- **2× MD Level Recognition (Issued by VP)** & **Director-Level Spotlight Award** — *Verizon (2023–2024)*
